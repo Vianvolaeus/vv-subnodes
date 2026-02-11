@@ -12,7 +12,7 @@
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Painter.png" alt="painter pixel logo" width="64" height="64" align="left" />
 
-## Substance Painter
+### Substance Painter
 
 <details>
 <summary> " Click to view... "</summary>
@@ -28,10 +28,12 @@
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Designer.png" alt="designer pixel logo" width="64" height="64" align="left" />
 
-## Substance Designer
+### Substance Designer
 
 <details>
 <summary> " Click to view... "</summary>
+
+<br>
 
 - **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:**
     - Add content to an existing library
