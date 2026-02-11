@@ -14,7 +14,6 @@
 ### Substance Painter
 
 ---
-<br>
 
 - **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:** 
 
@@ -28,8 +27,6 @@
 ### Substance Designer
 
 ---
-<br>
-
 
 - **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:**
     - Add content to an existing library
