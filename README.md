@@ -99,14 +99,13 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr><br>
-<table>
-  <tr>
-    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" width="50%" alt="Color" /></td>
-    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" width="50%" alt="Greyscale" /></td>
-    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" width="50%" alt="SBS" /></td>
-    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png" width="50%" alt="SBSAR" /></td>
-  </tr>
-</table>
+<p>
+    <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" width="50%" alt="Color" /></td>
+    <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" width="50%" alt="Greyscale" /></td>
+    <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" width="50%" alt="SBS" /></td>
+    <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png" width="50%" alt="SBSAR" /></td>
+</p>
+
 <h3> Transform matrix node; parametrized.<br>Similar to Transform2D node in Designer. </h3>
 <hr>
 
