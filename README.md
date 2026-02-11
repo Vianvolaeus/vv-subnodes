@@ -97,14 +97,14 @@
 
 
 ### VV 2-Pass Soften
-<br><br>
+<br>
 <p align="left">
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/color.png"    alt="Color"    width="20%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/greyscale.png" alt="Greyscale" width="20%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbs.png"      alt="SBS"      width="20%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbsar.png"    alt="SBSAR"    width="20%" />
 </p>
-<br><br>
+<br>
 <details>
 <summary><b>Description:</b></summary>
 <hr>
