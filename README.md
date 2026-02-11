@@ -14,18 +14,22 @@
 ### Substance Painter
 
 ---
+<br>
 
 - **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:** 
+
     - save it to an existing library / shelf
     - add the downloaded folder(s) as a [library inside Painter](https://helpx.adobe.com/substance-3d-painter/interface/settings/libraries-configuration.html)
 
-
+---
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Designer.png" alt="designer pixel logo" width="64" height="64" align="left" />
 
 ### Substance Designer
 
 ---
+<br>
+
 
 - **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:**
     - Add content to an existing library
