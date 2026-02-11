@@ -9,11 +9,13 @@
 ---
 
 # Installation
+
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Painter.png" alt="painter pixel logo" width="64" height="64" align="left" />
 
 ## Substance Painter
 
----
+<details>
+<summary> " Click to view... "</summary>
 
 - **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:** 
 
@@ -24,12 +26,13 @@
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Designer.png" alt="designer pixel logo" width="64" height="64" align="left" />
 
-<details>
-<summary> " `Substance Designer` "</summary>
+</details>
 
 ## Substance Designer
 
----
+<details>
+<summary> " Click to view... "</summary>
+
 
 - **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:**
     - Add content to an existing library
