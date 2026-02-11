@@ -252,7 +252,7 @@
 [comment]: # (VV GS Denoiser)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV GS Denoise.jpg" alt="VV GS Denoiser" width="192" height="192" align="left" />
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/denoise.gif" alt="Denoiser gif" width="192" height="192" align="right" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/denoiser.gif" alt="Denoiser gif" width="192" height="192" align="right" />
 
 ### VV GS Denoiser
 <br>
