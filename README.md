@@ -91,7 +91,7 @@
 
 
 [comment]: # (VV 2-Pass Soften)
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV 2Pass-Soften.jpg" alt="2pass thumb" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV 2Pass Soften.jpg" alt="2pass thumb" width="192" height="192" align="left" />
 
 
 ### VV 2Pass-Soften
@@ -185,7 +185,7 @@
 
 [comment]: # (VV Alpha ZeroOne)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Alpha ZeroOne.jpg" alt="VV Alpha ZeroOne" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Alpha ZeroOne.png" alt="VV Alpha ZeroOne" width="128" height="128" align="left" />
 
 ### VV Alpha ZeroOne
 <br>
@@ -213,7 +213,7 @@
 
 [comment]: # (VV Cuteify)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Cuteify.jpg" alt="VV Cuteify" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Cuteify Color.jpg" alt="VV Cuteify" width="128" height="128" align="left" />
 
 ### VV Cuteify
 <br>
@@ -241,7 +241,7 @@
 
 [comment]: # (VV GS Denoiser)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV GS Denoiser.jpg" alt="VV GS Denoiser" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV GS Denoise.jpg" alt="VV GS Denoiser" width="128" height="128" align="left" />
 
 ### VV GS Denoiser
 <br>
@@ -297,7 +297,7 @@
 
 [comment]: # (VV Range Select)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Range Select.jpg" alt="VV Range Select" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Range Select GS.jpg" alt="VV Range Select" width="128" height="128" align="left" />
 
 ### VV Range Select
 <br>
@@ -325,7 +325,7 @@
 
 [comment]: # (VV Shape Plus)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Shape Plus.jpg" alt="VV Shape Plus" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Shape_Plus.jpg" alt="VV Shape Plus" width="128" height="128" align="left" />
 
 ### VV Shape Plus
 <br>
@@ -381,7 +381,7 @@
 
 [comment]: # (VV Transform2D)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Transform2D.jpg" alt="VV Transform2D" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Transform2D Color.jpg" alt="VV Transform2D" width="128" height="128" align="left" />
 
 ### VV Transform2D
 <br>
@@ -465,7 +465,7 @@
 
 [comment]: # (VV UV Coord)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV UV Coord.jpg" alt="VV UV Coord" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV UV Co-ords.jpg" alt="VV UV Coord" width="128" height="128" align="left" />
 
 ### VV UV Coord
 <br>
