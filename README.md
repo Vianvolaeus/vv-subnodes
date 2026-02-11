@@ -17,7 +17,10 @@
 <details>
 <summary> " Click to view... "</summary>
 
+<br>
+
 - **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:** 
+
     - save it to an existing library / shelf
     - add the downloaded folder(s) as a [library inside Painter](https://helpx.adobe.com/substance-3d-painter/interface/settings/libraries-configuration.html)
 
