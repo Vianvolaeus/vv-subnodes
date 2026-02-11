@@ -133,6 +133,7 @@
 [comment]: # (VV A-B)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV A-B.jpg" alt="VV A-B" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/ab.gif" alt="ab gif" width="192" height="192" align="right" />
 
 ### VV A-B
 <br>
@@ -161,6 +162,7 @@
 [comment]: # (VV Alpha Threshold)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Alpha Threshold.jpg" alt="VV Alpha Threshold" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/alphathreshold.gif" alt="AT gif" width="192" height="192" align="right" />
 
 ### VV Alpha Threshold
 <br>
@@ -189,7 +191,7 @@
 [comment]: # (VV Alpha ZeroOne)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Alpha ZeroOne.png" alt="VV Alpha ZeroOne" width="192" height="192" align="left" />
-
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/alphazeroone.gif" alt="alpha 01 gif" width="192" height="192" align="right" />
 ### VV Alpha ZeroOne
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
