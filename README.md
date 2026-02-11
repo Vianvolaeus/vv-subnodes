@@ -65,8 +65,6 @@
 <details>
 <summary><b>Content Tags</b></summary>
 <hr>
-<br>
-<br>
 <table>
   <tr>
     <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" alt="Color" width="192" /></td>
@@ -91,10 +89,61 @@
 
 ---
 
+[comment]: # (################)
+[comment]: # (VV 2-Pass Soften)
+[comment]: # (################)
+
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV 2-Pass Soften.jpg" alt="2pass thumb" width="128" height="128" align="left" />
 
 
 ### VV 2-Pass Soften
+<br><br>
+<p align="left">
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/color.png"    alt="Color"    width="20%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/greyscale.png" alt="Greyscale" width="20%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbs.png"      alt="SBS"      width="20%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbsar.png"    alt="SBSAR"    width="20%" />
+</p>
+<br><br>
+<details>
+<summary><b>Description:</b></summary>
+<hr>
+
+<h3> Double blur node / soften effect. <br>First pass acts like regular gaussian; second blurs inside original shape limits.  </h3>
+<hr>
+ 
+[comment]: # (Parameter description table - enter params, light description)
+
+| Parameter | Description |
+| --- | --- |
+| First Pass | First pass (shape internal) of soften / blur.  |
+| Second Pass | Second pass (guassian, full image) of soften / blur.  |
+| Auto Levels | Determines whether or not to Auto Level (normalise values in range of 0-1).  |
+| Output Glow Only? | Outputs just the difference between input and output. Greyscale only. |
+| Mask Type | Color only - determines how to create a mask from input. |
+| Invert Mask | Choose whether or not to invert the generated mask. |
+
+
+
+</details>
+
+---
+
+
+
+
+</details>
+
+---
+
+[comment]: # (################)
+[comment]: # (Item name)
+[comment]: # (################)
+
+<img src="{thumbnail URL - https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/thumbs/{thumbnail.jpg}" alt="{thumbnail}" width="128" height="128" align="left" />
+
+
+### Item name
 
 <p align="left">
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/color.png"    alt="Color"    width="20%" />
@@ -107,20 +156,17 @@
 <summary><b>Description:</b></summary>
 <hr><br><br>
 
-<h3> Transform matrix node; parametrized.<br>Similar to Transform2D node in Designer. </h3>
+<h3> Summary of node.<br>Any additional details. </h3>
 <hr>
+ 
+[comment]: # (Parameter description table - enter params, light description)
 
+| Parameter | Description |
+| --- | --- |
+| Category | Transform matrix node |
+| Parameters | translation, rotation, scale — add specifics here |
+| Notes | Add custom notes or usage examples here |
 
 </details>
 
 ---
-
-
-
-Tag table
-<p align="left">
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/color.png"    alt="Color"    width="20%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/greyscale.png" alt="Greyscale" width="20%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbs.png"      alt="SBS"      width="20%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbsar.png"    alt="SBSAR"    width="20%" />
-</p>
