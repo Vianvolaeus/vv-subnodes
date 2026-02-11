@@ -4,7 +4,7 @@
 
 ---
 
-### A selection of handy toolkit nodes, for streamlining, or adding & extending SD/SP functionality
+### A selection of handy toolkit nodes, for streamlining, adding & extending SD/SP functionality.
 
 ---
 
@@ -67,14 +67,38 @@
 <hr>
 <b>Nodes / graphs / SBSARs will have tags:</b>
 <br>
+
+<table>
+  <tr>
+    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" alt="Color" width="25%" /></td>
+    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" width="25%" /></td>
+    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" alt="SBS" width="25%" /></td>
+    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png" alt="SBSAR" width="25%" /></td>
+  </tr>
+</table>
+
 - Color: used for and compatible with Color inputs<br>
 - Greyscale: used for and compatible with Greyscale inputs<br>
 - SBS: Substance Designer graph available; uncompressed (editable graph)<br>
 - SBSAR: Substance Archive format (Painter & Designer compatible)<br>
+
 </details>
 
 ---
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV 2-Pass Soften.jpg" alt="2pass thumb" width="64" height="64" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV 2-Pass Soften.jpg" alt="2pass thumb" width="128" height="128" align="left" />
 
-## VV 2-Pass Soften
+
+### VV 2-Pass Soften
+
+<details>
+<summary><b>Description:</b></summary>
+<hr><br>
+<h3> Transform matrix node; parametrized.<br>
+Similar to Transform2D node in Designer. </h3>
+<hr>
+
+
+</details>
+
+---
