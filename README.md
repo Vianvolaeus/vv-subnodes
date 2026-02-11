@@ -92,6 +92,7 @@
 
 [comment]: # (VV 2-Pass Soften)
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV 2-Pass Soften.jpg" alt="2pass thumb" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/2pass.gif" alt="2pass thumb" width="192" height="192" align="left" />
 
 
 ### VV 2Pass-Soften
@@ -495,7 +496,7 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Simple UV coordinate input for UV Mapper nodes; etc.<br> Good for using with Warp nodes / other processing for interesting effects. </h3>
 <hr>
 
 | Parameter | Description |
