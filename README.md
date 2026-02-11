@@ -8,10 +8,10 @@
 
 ---
 
-## Installation
+# Installation
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Painter.png" alt="painter pixel logo" width="64" height="64" align="left" />
 
-### Substance Painter
+## Substance Painter
 
 ---
 
@@ -24,7 +24,10 @@
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Designer.png" alt="designer pixel logo" width="64" height="64" align="left" />
 
-### Substance Designer
+<details>
+<summary> " `Substance Designer` "</summary>
+
+## Substance Designer
 
 ---
 
@@ -34,7 +37,6 @@
 
 - Ensure [content is discoverable](https://helpx.adobe.com/substance-3d-designer/interface/the-library/managing-custom-content-and-filters.html)
 
-
 --- 
 
 > [!TIP]
@@ -42,3 +44,8 @@
 >    - **Metadata is consistent in these nodes - advise using:**
 >       - *Author:* VIANVOLAEUS
 >       - *Label:* contains "VV"
+
+</details>
+
+---
+
