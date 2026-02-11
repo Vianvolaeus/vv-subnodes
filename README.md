@@ -69,19 +69,19 @@
 <br>
 <table>
   <tr>
-    <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" alt="Color" width="384" /></td>
+    <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" alt="Color" width="192" /></td>
     <td valign="top"><strong>Color</strong><br>Used for and compatible with Color inputs.</td>
   </tr>
   <tr>
-    <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" width="384" /></td>
+    <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" width="192" /></td>
     <td valign="top"><strong>Greyscale</strong><br>Used for and compatible with Greyscale inputs.<br>In Painter; these are compatible with Masks. </td>
   </tr>
   <tr>
-    <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" alt="SBS" width="384" /></td>
+    <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" alt="SBS" width="192" /></td>
     <td valign="top"><strong>SBS</strong><br>Substance Designer graph (editable).</td>
   </tr>
   <tr>
-    <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png" alt="SBSAR" width="384" /></td>
+    <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png" alt="SBSAR" width="192" /></td>
     <td valign="top"><strong>SBSAR</strong><br>Substance Archive format (Painter & Designer compatible).</td>
   </tr>
 </table>
