@@ -67,20 +67,26 @@
 <hr>
 <b>Nodes / graphs / SBSARs will have tags:</b>
 <br>
-
+<br>
 <table>
   <tr>
-    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" alt="Color" width="25%" /></td>
-    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" width="25%" /></td>
-    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" alt="SBS" width="25%" /></td>
-    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png" alt="SBSAR" width="25%" /></td>
+    <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" alt="Color" width="384" /></td>
+    <td valign="top"><strong>Color</strong><br>Used for and compatible with Color inputs.</td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" width="384" /></td>
+    <td valign="top"><strong>Greyscale</strong><br>Used for and compatible with Greyscale inputs.</td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" alt="SBS" width="384" /></td>
+    <td valign="top"><strong>SBS</strong><br>Substance Designer graph (editable).</td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png" alt="SBSAR" width="384" /></td>
+    <td valign="top"><strong>SBSAR</strong><br>Substance Archive format (Painter & Designer compatible).</td>
   </tr>
 </table>
 
-- Color: used for and compatible with Color inputs<br>
-- Greyscale: used for and compatible with Greyscale inputs<br>
-- SBS: Substance Designer graph available; uncompressed (editable graph)<br>
-- SBSAR: Substance Archive format (Painter & Designer compatible)<br>
 
 </details>
 
