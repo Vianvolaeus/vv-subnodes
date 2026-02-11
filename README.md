@@ -102,9 +102,8 @@
   <div style="flex-basis:100%;height:0"></div>
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/2pass.gif" alt="2pass thumb" width="192" height="192" align="right" />
 </div>
-
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/2pass.gif" alt="2pass thumb" width="192" height="192" align="right" />
 
 <br>
 <details>
