@@ -99,10 +99,11 @@
 ### VV 2-Pass Soften
 <br>
 <p align="left">
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/color.png"    alt="Color"    width="20%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/greyscale.png" alt="Greyscale" width="20%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbs.png"      alt="SBS"      width="20%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbsar.png"    alt="SBSAR"    width="20%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/color.png"    alt="Color"    width="12.5%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/greyscale.png" alt="Greyscale" width="12.5%" />
+  <br>
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbs.png"      alt="SBS"      width="12.5%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbsar.png"    alt="SBSAR"    width="12.5%" />
 </p>
 <br>
 <details>
