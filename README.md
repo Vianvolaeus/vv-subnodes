@@ -15,7 +15,7 @@
 ### Substance Painter
 
 <details>
-<summary> " Click to view... "</summary>
+<summary> "Click to view... "</summary>
 
 <br>
 
@@ -34,7 +34,7 @@
 ### Substance Designer
 
 <details>
-<summary> " Click to view... "</summary>
+<summary> "Click to view... "</summary>
 
 <br>
 
@@ -52,9 +52,11 @@
 
 > [!TIP]
 > - ***For Designer - consider setting up a [Filter](https://helpx.adobe.com/substance-3d-designer/interface/the-library/managing-custom-content-and-filters.html)***
->    - **Metadata is consistent in these nodes - advise using:**
->       - *Author:* VIANVOLAEUS
->       - *Label:* contains "VV"
+>
+>    - *Metadata is consistent in these nodes, so should be plenty of filter options.* 
+>       - **Advise using:**
+>           - Author: *VIANVOLAEUS*
+>           - Label: *contains "VV"*
 
 ---
 
