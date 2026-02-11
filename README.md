@@ -129,7 +129,7 @@
 
 [comment]: # (VV A-B)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV A-B.jpg" alt="VV A-B" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV A-B.jpg" alt="VV A-B" width="192" height="192" align="left" />
 
 ### VV A-B
 <br>
@@ -157,7 +157,7 @@
 
 [comment]: # (VV Alpha Threshold)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Alpha Threshold.jpg" alt="VV Alpha Threshold" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Alpha Threshold.jpg" alt="VV Alpha Threshold" width="192" height="192" align="left" />
 
 ### VV Alpha Threshold
 <br>
@@ -185,7 +185,7 @@
 
 [comment]: # (VV Alpha ZeroOne)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Alpha ZeroOne.png" alt="VV Alpha ZeroOne" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Alpha ZeroOne.png" alt="VV Alpha ZeroOne" width="192" height="192" align="left" />
 
 ### VV Alpha ZeroOne
 <br>
@@ -213,7 +213,7 @@
 
 [comment]: # (VV Cuteify)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Cuteify Color.jpg" alt="VV Cuteify" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Cuteify Color.jpg" alt="VV Cuteify" width="192" height="192" align="left" />
 
 ### VV Cuteify
 <br>
@@ -241,7 +241,7 @@
 
 [comment]: # (VV GS Denoiser)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV GS Denoise.jpg" alt="VV GS Denoiser" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV GS Denoise.jpg" alt="VV GS Denoiser" width="192" height="192" align="left" />
 
 ### VV GS Denoiser
 <br>
@@ -269,7 +269,7 @@
 
 [comment]: # (VV GFlipper)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV GFlipper.jpg" alt="VV GFlipper" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV GFlipper.jpg" alt="VV GFlipper" width="192" height="192" align="left" />
 
 ### VV GFlipper
 <br>
@@ -297,7 +297,7 @@
 
 [comment]: # (VV Range Select)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Range Select GS.jpg" alt="VV Range Select" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Range Select GS.jpg" alt="VV Range Select" width="192" height="192" align="left" />
 
 ### VV Range Select
 <br>
@@ -325,7 +325,7 @@
 
 [comment]: # (VV Shape Plus)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Shape_Plus.jpg" alt="VV Shape Plus" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Shape_Plus.jpg" alt="VV Shape Plus" width="192" height="192" align="left" />
 
 ### VV Shape Plus
 <br>
@@ -353,7 +353,7 @@
 
 [comment]: # (VV TextFilter)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV TextFilter.jpg" alt="VV TextFilter" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV TextFilter.jpg" alt="VV TextFilter" width="192" height="192" align="left" />
 
 ### VV TextFilter
 <br>
@@ -381,7 +381,7 @@
 
 [comment]: # (VV Transform2D)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Transform2D Color.jpg" alt="VV Transform2D" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Transform2D Color.jpg" alt="VV Transform2D" width="192" height="192" align="left" />
 
 ### VV Transform2D
 <br>
@@ -409,7 +409,7 @@
 
 [comment]: # (VV UCB)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV UCB.jpg" alt="VV UCB" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV UCB.jpg" alt="VV UCB" width="192" height="192" align="left" />
 
 ### VV UCB
 <br>
@@ -437,7 +437,7 @@
 
 [comment]: # (VV UV Border Distance)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV UV Border Distance.jpg" alt="VV UV Border Distance" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV UV Border Distance.jpg" alt="VV UV Border Distance" width="192" height="192" align="left" />
 
 ### VV UV Border Distance
 <br>
@@ -465,7 +465,7 @@
 
 [comment]: # (VV UV Coord)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV UV Co-ords.jpg" alt="VV UV Coord" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV UV Co-ords.jpg" alt="VV UV Coord" width="192" height="192" align="left" />
 
 ### VV UV Coord
 <br>
@@ -493,7 +493,7 @@
 
 [comment]: # (VV WaterScene)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV WaterScene.jpg" alt="VV WaterScene" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV WaterScene.jpg" alt="VV WaterScene" width="192" height="192" align="left" />
 
 ### VV WaterScene
 <br>
