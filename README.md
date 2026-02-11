@@ -15,7 +15,7 @@
 ### Substance Painter
 
 <details>
-<summary> "Click to view... "</summary>
+<summary> <b>"Click to view guide..."</b></summary>
 
 <br>
 
@@ -34,7 +34,7 @@
 ### Substance Designer
 
 <details>
-<summary> "Click to view... "</summary>
+<summary> <b>"Click to view guide..."</b></summary>
 
 <br>
 
