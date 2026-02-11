@@ -93,7 +93,7 @@
 [comment]: # (VV 2-Pass Soften)
 [comment]: # (################)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV 2-Pass Soften.jpg" alt="2pass thumb" width="128" height="128" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV 2-Pass Soften.jpg" alt="2pass thumb" width="256" height="256" align="left" />
 
 
 ### VV 2-Pass Soften
