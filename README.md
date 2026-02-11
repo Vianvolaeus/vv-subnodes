@@ -98,12 +98,13 @@
 
 <details>
 <summary><b>Description:</b></summary>
-<hr><br>
-<p align="center">
-    <a href="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" width="50%" alt="Color" /></a>
-    <a href="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" width="50%" alt="Greyscale" /></a>
-    <a href="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" width="50%" alt="SBS" /></a>
-    <a href="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png" width="50%" alt="SBSAR" /></a>
+<hr><br><br>
+
+<p align="left">
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/color.png"    alt="Color"    width="20%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/greyscale.png" alt="Greyscale" width="20%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbs.png"      alt="SBS"      width="20%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbsar.png"    alt="SBSAR"    width="20%" />
 </p>
 
 <h3> Transform matrix node; parametrized.<br>Similar to Transform2D node in Designer. </h3>
@@ -117,11 +118,9 @@
 
 
 Tag table
-<table>
-  <tr>
-    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" alt="Color" /></td>
-    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" /></td>
-    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" alt="SBS" /></td>
-    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png" alt="SBSAR" /></td>
-  </tr>
-</table>
+<p align="left">
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/color.png"    alt="Color"    width="20%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/greyscale.png" alt="Greyscale" width="20%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbs.png"      alt="SBS"      width="20%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbsar.png"    alt="SBSAR"    width="20%" />
+</p>
