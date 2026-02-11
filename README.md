@@ -98,13 +98,12 @@
 
 ### VV 2-Pass Soften
 <br>
-<p align="left">
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/color.png"    alt="Color"    width="12.5%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/greyscale.png" alt="Greyscale" width="12.5%" />
-  <br><br><br>
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbs.png"      alt="SBS"      width="12.5%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbsar.png"    alt="SBSAR"    width="12.5%" />
-</p>
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
+</div>
 <br>
 <details>
 <summary><b>Description:</b></summary>
