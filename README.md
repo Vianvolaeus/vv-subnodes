@@ -60,3 +60,21 @@
 
 ---
 
+# Nodes
+
+<details>
+<summary><b>Content Tags</b></summary>
+<hr>
+<b>Nodes / graphs / SBSARs will have tags:</b>
+<br>
+- Color: used for and compatible with Color inputs<br>
+- Greyscale: used for and compatible with Greyscale inputs<br>
+- SBS: Substance Designer graph available; uncompressed (editable graph)<br>
+- SBSAR: Substance Archive format (Painter & Designer compatible)<br>
+</details>
+
+---
+
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV 2-Pass Soften.jpg" alt="2pass thumb" width="64" height="64" align="left" />
+
+## VV 2-Pass Soften
