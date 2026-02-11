@@ -404,12 +404,12 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Exposed parameteric version of Transform2D node. <br> Mainly to bring similar functionality to Painter / nested params in Designer. </h3>
 <hr>
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
+| NOTE: | See node on-hover desc. or see [Transform2D docs](https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/atomic-nodes/transformation-2d.html)|
 
 </details>
 
@@ -431,7 +431,7 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Simple greyscale-to-color conversion using optimized Uniform Color node. Uses mask as alpha. <br> Optional background color. </h3>
 <hr>
 
 | Parameter | Description |
@@ -457,7 +457,7 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> More advanced; arguably strictly better interpretation of UV Border Distance node. <br> Allows for single pixel, exactly at border strokes. <br> Inline distance controls.<br> Very good for UV based bevels / borders. </h3>
 <hr>
 
 | Parameter | Description |
