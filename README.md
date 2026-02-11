@@ -163,7 +163,6 @@
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
@@ -190,8 +189,7 @@
 ### VV Alpha ZeroOne
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />>
   <div style="flex-basis:100%;height:0"></div>
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
@@ -246,10 +244,8 @@
 ### VV GS Denoiser
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
 </div>
 <br>
@@ -275,7 +271,6 @@
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
@@ -302,7 +297,6 @@
 ### VV Range Select
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
@@ -330,7 +324,6 @@
 ### VV Shape Plus
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
@@ -358,7 +351,6 @@
 ### VV TextFilter
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
@@ -414,7 +406,6 @@
 ### VV UCB
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
@@ -442,10 +433,8 @@
 ### VV UV Border Distance
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
 </div>
 <br>
@@ -471,7 +460,6 @@
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
