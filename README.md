@@ -9,14 +9,27 @@
 ---
 
 ## Installation
-<h3>Substance Painter </h3>
+<table>
+<tr>
+<td valign="top">
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Painter.png" alt="painter pixel logo" width="64" height="64" />
+</td>
+<td>
+  <h3>Substance Painter</h3>
+  <ul>
+    <li><strong>Download the latest <a href="https://github.com/Vianvolaeus/vv-subnodes/releases">Release</a> and either:</strong>
+      <ul>
+        <li>save it to an existing library / shelf</li>
+        <li>add the downloaded folder(s) as a <a href="https://helpx.adobe.com/substance-3d-painter/interface/settings/libraries-configuration.html">library inside Painter</a></li>
+      </ul>
+    </li>
+  </ul>
+</td>
+</tr>
+</table>
 
-| <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Painter.png" alt="painter pixel logo" width="64" height="64" /> | <li><strong>Download the latest <a href="https://github.com/Vianvolaeus/vv-subnodes/releases">Release</a> and either:</strong><ul><li><i>save it to an existing library / shelf</li><li>add the downloaded folder(s) as a <a href="https://helpx.adobe.com/substance-3d-painter/interface/settings/libraries-configuration.html">library inside Painter</a></li></li> |
-| --- | --- |
 
 
-
-<h3>Substance Designer</h3>
 <table>
 <tr>
 <td valign="top">
