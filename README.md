@@ -18,21 +18,20 @@
 <summary> " Click to view... "</summary>
 
 - **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:** 
-
     - save it to an existing library / shelf
     - add the downloaded folder(s) as a [library inside Painter](https://helpx.adobe.com/substance-3d-painter/interface/settings/libraries-configuration.html)
 
+</details>
+
 ---
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Designer.png" alt="designer pixel logo" width="64" height="64" align="left" />
 
-</details>
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Designer.png" alt="designer pixel logo" width="64" height="64" align="left" />
 
 ## Substance Designer
 
 <details>
 <summary> " Click to view... "</summary>
-
 
 - **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:**
     - Add content to an existing library
@@ -40,15 +39,17 @@
 
 - Ensure [content is discoverable](https://helpx.adobe.com/substance-3d-designer/interface/the-library/managing-custom-content-and-filters.html)
 
+
+</details>
+
 --- 
 
+
 > [!TIP]
-> - ***Consider setting up a [Filter](https://helpx.adobe.com/substance-3d-designer/interface/the-library/managing-custom-content-and-filters.html)***
+> - ***For Designer - consider setting up a [Filter](https://helpx.adobe.com/substance-3d-designer/interface/the-library/managing-custom-content-and-filters.html)***
 >    - **Metadata is consistent in these nodes - advise using:**
 >       - *Author:* VIANVOLAEUS
 >       - *Label:* contains "VV"
-
-</details>
 
 ---
 
