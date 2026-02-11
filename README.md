@@ -99,8 +99,15 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr><br>
-<h3> Transform matrix node; parametrized.<br>
-Similar to Transform2D node in Designer. </h3>
+<table>
+  <tr>
+    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" width="50%" alt="Color" /></td>
+    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" width="50%" alt="Greyscale" /></td>
+    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" width="50%" alt="SBS" /></td>
+    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png" width="50%" alt="SBSAR" /></td>
+  </tr>
+</table>
+<h3> Transform matrix node; parametrized.<br>Similar to Transform2D node in Designer. </h3>
 <hr>
 
 
@@ -108,6 +115,9 @@ Similar to Transform2D node in Designer. </h3>
 
 ---
 
+
+
+Tag table
 <table>
   <tr>
     <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" alt="Color" /></td>
