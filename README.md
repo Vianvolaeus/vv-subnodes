@@ -13,6 +13,7 @@
 
 ### Substance Painter
 
+---
 
 - **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:** 
     - save it to an existing library / shelf
@@ -23,6 +24,8 @@
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Designer.png" alt="designer pixel logo" width="64" height="64" align="left" />
 
 ### Substance Designer
+
+---
 
 - **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:**
     - Add content to an existing library
