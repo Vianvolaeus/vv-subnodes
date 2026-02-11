@@ -65,7 +65,6 @@
 <details>
 <summary><b>Content Tags</b></summary>
 <hr>
-<b>Nodes / graphs / SBSARs will have tags:</b>
 <br>
 <br>
 <table>
@@ -75,7 +74,7 @@
   </tr>
   <tr>
     <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" width="384" /></td>
-    <td valign="top"><strong>Greyscale</strong><br>Used for and compatible with Greyscale inputs.</td>
+    <td valign="top"><strong>Greyscale</strong><br>Used for and compatible with Greyscale inputs.<br>In Painter; these are compatible with Masks. </td>
   </tr>
   <tr>
     <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" alt="SBS" width="384" /></td>
@@ -108,3 +107,12 @@ Similar to Transform2D node in Designer. </h3>
 </details>
 
 ---
+
+<table>
+  <tr>
+    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" alt="Color" /></td>
+    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" /></td>
+    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" alt="SBS" /></td>
+    <td><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png" alt="SBSAR" /></td>
+  </tr>
+</table>
