@@ -68,11 +68,11 @@
 <table>
   <tr>
     <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png" alt="Color" width="192" /></td>
-    <td valign="top"><strong>Color</strong><br>Used for and compatible with Color inputs.</td>
+    <td valign="top"><strong>Color</strong><br>Accepts color inputs, and/or generates Color outputs.</td>
   </tr>
   <tr>
     <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" width="192" /></td>
-    <td valign="top"><strong>Greyscale</strong><br>Used for and compatible with Greyscale inputs.<br>In Painter; these are compatible with Masks. </td>
+    <td valign="top"><strong>Greyscale</strong><br>Accepts color inputs, and/or generates Greyscale outputs.<br>In Painter; these are compatible with / usable as Masks. </td>
   </tr>
   <tr>
     <td valign="top"><img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png" alt="SBS" width="192" /></td>
@@ -144,12 +144,12 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Compare two inputs side by side.<br> Has color / GS toggle.<br> Useful for "before/after" comparisons. </h3>
 <hr>
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
+| Mode | Switch input mode between Color and Greyscale. |
 
 </details>
 
@@ -171,12 +171,13 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Apply a threshold to the Alpha channel of the input. <br> Parametric controls. </h3>
 <hr>
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
+| Threshold | Float value for the threshold effect. |
+| Mode | Greater than / GTE / Less than / LTE; etc. Determines how to discard values. | 
 
 </details>
 
@@ -198,13 +199,12 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Flood alpha channel with fixed value. <br> Set to 0 or 1 uniformly.  </h3>
 <hr>
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
-
+| Mode | Set 0 / 1 / Original alpha. |
 </details>
 
 ---
@@ -226,12 +226,16 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Rounding, pillowing, softening effect with hard threshold.<br> Very useful for "rounding out" hard edges, alphas, etc. </h3>
 <hr>
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
+| Pillowing | Softens hard angles and creates a pillowing effect overall.  |
+| Smoothing | Smoothing applied to the entire input / image. Higher values soften the overall result |
+| Clip Tweak | Slider value for threshold tweak. If output is "jagged" or looks funky; tweak this. |
+| Repeat | Repeat the effect multiple times. |
+| Color Handler | Alternate color mode for Color version. |
 
 </details>
 
@@ -252,12 +256,12 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Subtle denoiser for greyscale inputs. </h3>
 <hr>
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
+| Mode Selector | How strong to denoise / which strength mode to use. |
 
 </details>
 
@@ -279,12 +283,12 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Simple G channel inversion / "flip".  </h3>
 <hr>
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
+| Flip G Channel | Flip or disable flip. |
 
 </details>
 
@@ -306,13 +310,16 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Select a range of greyscale values by setting a lower and upper boundary.<br> Specifically *does not* change original values (like histo nodes), unless Falloff is used. </h3>
 <hr>
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
-
+| Lower Boundary | Anything *below* this value is discarded. |
+| Upper Boundary | Anything *above* this value is discarded. |
+| Falloff | Remap values from lower boundary to upper boundary, using a curve profile defined by Falloff End.|
+| Falloff End | Specifies endpoint for Falloff procedure. 1 will fully remap. 0.5 will "fall into" the original values halfway through the distance. |
+| Background Value | Value to use for discarded pixels. |
 </details>
 
 ---
@@ -333,12 +340,14 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Extension of the Shape node; with built in axial offset & greyscale inversion. </h3>
 <hr>
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
+| NOTE: | See original shape node for more detail. |
+| Offset | 2D transformation for the shape. |
+| Invert | Invert the greyscale values of the output. |
 
 </details>
 
@@ -360,12 +369,19 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Filter for mild degradation, blurring and alteration of text; without losing too much detail / original glyph shapes. <br> Good for wear / aging. </h3>
 <hr>
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
+| Relief Blur | Mild blur effect. |
+| Pillowing | Softens hard angles and creates a pillowing effect overall.  |
+| Smoothing | Smoothing applied to the entire input / image. Higher values soften the overall result |
+| Clip Tweak | Slider value for threshold tweak. If output is "jagged" or looks funky; tweak this. |
+| Repeat | Repeat the effect multiple times. |
+| Chisel Normal | Slight of intermediate normal gradients for harder, more chiseled look. |
+| Intensity | Normal intensity. |
+| Normal Format | Flip G channel for oGL / dX. |
 
 </details>
 
