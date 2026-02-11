@@ -218,6 +218,7 @@
 [comment]: # (VV Cuteify)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Cuteify Color.jpg" alt="VV Cuteify" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/cuteify.gif" alt="Cuteify gif" width="192" height="192" align="right" />
 
 
 ### VV Cuteify
@@ -251,6 +252,7 @@
 [comment]: # (VV GS Denoiser)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV GS Denoise.jpg" alt="VV GS Denoiser" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/denoise.gif" alt="Denoiser gif" width="192" height="192" align="right" />
 
 ### VV GS Denoiser
 <br>
@@ -277,6 +279,7 @@
 [comment]: # (VV GFlipper)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV GFlipper.jpg" alt="VV GFlipper" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/gflipper.gif" alt="Gflippery gif" width="192" height="192" align="right" />
 
 ### VV GFlipper
 <br>
@@ -304,6 +307,7 @@
 [comment]: # (VV Range Select)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Range Select GS.jpg" alt="VV Range Select" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/rangeselect.gif" alt="range select gif" width="192" height="192" align="right" />
 
 ### VV Range Select
 <br>
@@ -334,6 +338,7 @@
 [comment]: # (VV Shape Plus)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Shape_Plus.jpg" alt="VV Shape Plus" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/shapeplus.gif" alt="Shape plus gif" width="192" height="192" align="right" />
 
 ### VV Shape Plus
 <br>
@@ -363,6 +368,7 @@
 [comment]: # (VV TextFilter)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV TextFilter.jpg" alt="VV TextFilter" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/textfilter.gif" alt="Text filter gif" width="192" height="192" align="right" />
 
 ### VV TextFilter
 <br>
@@ -397,6 +403,7 @@
 [comment]: # (VV Transform2D)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Transform 2D Color.jpg" alt="VV Transform2D" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/transform2d.gif" alt="2D transform gif" width="192" height="192" align="right" />
 
 ### VV Transform2D
 <br>
@@ -425,6 +432,7 @@
 [comment]: # (VV UCB)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV UCB.jpg" alt="VV UCB" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/ucb.gif" alt="UCB gif" width="192" height="192" align="right" />
 
 ### VV UCB
 <br>
@@ -454,6 +462,7 @@
 [comment]: # (VV UV Border Distance)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV UV Border Distance.jpg" alt="VV UV Border Distance" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/borderdistance.gif" alt="borderdistance gif" width="192" height="192" align="right" />
 
 ### VV UV Border Distance
 <br>
@@ -489,6 +498,7 @@
 [comment]: # (VV UV Coord)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV UV Co-ords.jpg" alt="VV UV Coord" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/uv.gif" alt="uv gif" width="192" height="192" align="right" />
 
 ### VV UV Coord
 <br>
@@ -516,6 +526,7 @@
 [comment]: # (VV WaterScene)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Water Scene.jpg" alt="VV WaterScene" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/water.gif" alt="water gif" width="192" height="192" align="right" />
 
 ### VV WaterScene
 <br>
