@@ -436,7 +436,9 @@
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
+| FG Color | Foreground color. Color used by the mask input. |
+| Enable BG Color | Enable background color. Overrides alpha. |
+| BG Color | Background color. Rendered under the initial mask. |
 
 </details>
 
@@ -462,7 +464,16 @@
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
+| Border Width | Width of border stroke |
+| Border Offset | Offset the border stroke from the input's edge. |
+| Blur/Blur Mode | Choose between none / Blur / Distance |
+| Maximum Distance (or Blur Intensity) | Strength of effect |
+| Distance Mode | Distance calcuation mode. Keep at Euclidean if not sure. |
+| Levels On/Off | Switch for Levels settings. |
+| Post Effects/UV Blur Intensity | Optional 2D blur strength occuring after other blurring / distance. |
+| Post Effects/Contrast | Contrast occuring at the end of the process chain. |
+| Post Effects/Invert | Invert final output |
+| Limit Boundary | Limit rendering region to inside the bounds of the initial generated border. |
 
 </details>
 
@@ -489,7 +500,7 @@
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
+| Standard | Rendering standard. Controls flip of UV coordinates for rendering order. If you're using a UV mapper and things are upsidedown; switch this. |
 
 </details>
 
@@ -497,7 +508,7 @@
 
 [comment]: # (VV WaterScene)
 
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV WaterScene.jpg" alt="VV WaterScene" width="192" height="192" align="left" />
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Water Scene.jpg" alt="VV WaterScene" width="192" height="192" align="left" />
 
 ### VV WaterScene
 <br>
@@ -512,12 +523,17 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Summary of node. </h3>
+<h3> Example of animation and pixel art inside Substance Designer. </h3>
 <hr>
 
 | Parameter | Description |
 | --- | --- |
-| TODO | Add parameter details |
+| Frame | Frame "timeline" slider. |
+| Pink Coral/Thickness | Overall pink coral thickness. |
+| Pink Coral/Random Thickness | Random per-strand thickness. |
+| Green Coral/Tiling | Green coral tile factor.|
+| Green Coral/Profile Slice | Curve profile options for coral |
+| Green Coral/Hue | Hueshift. |
 
 </details>
 
