@@ -92,7 +92,6 @@
 
 [comment]: # (VV 2-Pass Soften)
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV 2-Pass Soften.jpg" alt="2pass thumb" width="192" height="192" align="left" />
-<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/2pass.gif" alt="2pass thumb" width="192" height="192" align="left" />
 
 
 ### VV 2Pass-Soften
@@ -104,6 +103,9 @@
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
 </div>
+
+<img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/gifs/2pass.gif" alt="2pass thumb" width="192" height="192" align="right" />
+
 <br>
 <details>
 <summary><b>Description:</b></summary>
