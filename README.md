@@ -196,7 +196,7 @@
 ### VV Alpha ZeroOne
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />>
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
@@ -218,6 +218,7 @@
 [comment]: # (VV Cuteify)
 
 <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/thumbs/VV Cuteify Color.jpg" alt="VV Cuteify" width="192" height="192" align="left" />
+
 
 ### VV Cuteify
 <br>
