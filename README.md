@@ -96,16 +96,16 @@
 
 ### VV 2-Pass Soften
 
-<details>
-<summary><b>Description:</b></summary>
-<hr><br><br>
-
 <p align="left">
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/color.png"    alt="Color"    width="20%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/greyscale.png" alt="Greyscale" width="20%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbs.png"      alt="SBS"      width="20%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources//readme-resources/tags/sbsar.png"    alt="SBSAR"    width="20%" />
 </p>
+
+<details>
+<summary><b>Description:</b></summary>
+<hr><br><br>
 
 <h3> Transform matrix node; parametrized.<br>Similar to Transform2D node in Designer. </h3>
 <hr>
