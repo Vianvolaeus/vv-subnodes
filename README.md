@@ -8,24 +8,21 @@
 
 ## Installation
 <p align="left">
-    <img width="64" height="64" src="./readme-resources/misc/painter.png" alt="painter pixel logo"> 
+    <img width="64" height="64" src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/misc/Painter.png" alt="painter pixel logo"> 
 <p>
 
 ### Substance Painter
 
 ---
-> [!TIP]
-> - **Download the latest Release and either:** 
+- **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:** 
     - save it to an existing library / shelf
     - add the downloaded folder(s) as a [library inside Painter](https://helpx.adobe.com/substance-3d-painter/interface/settings/libraries-configuration.html)
-- Download the latest Release and either: 
-    - save it to an existing library / shelf
-    - add the downloaded folder(s) as a [library inside Painter](https://helpx.adobe.com/substance-3d-painter/interface/settings/libraries-configuration.html)
+
 ---
 ### Substance Designer
 ---
 
-- Download the latest release and either:
+- **Download the latest [Release](https://github.com/Vianvolaeus/vv-subnodes/releases) and either:**
     - Add content to an existing library
     - [Add a new library using the downloaded folders](https://helpx.adobe.com/substance-3d-designer/interface/preferences-window/project-settings.html)
 
