@@ -265,7 +265,7 @@
 <details>
 <summary><b>Description:</b></summary>
 <hr>
-<h3> Subtle denoiser for greyscale inputs. </h3>
+<h3> Subtle denoiser for greyscale inputs.<br> Made for use with noise artifacted inputs or poorly quality ray-based bakes (AO; etc) </h3>
 <hr>
 
 | Parameter | Description |
@@ -437,7 +437,7 @@
 ### VV UCB
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
@@ -469,6 +469,7 @@
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
+  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
 </div>
 <br>
@@ -532,7 +533,6 @@
 <br>
 <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;">
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/color.png"    alt="Color"    style="width:12.5%" />
-  <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/greyscale.png" alt="Greyscale" style="width:12.5%" />
   <div style="flex-basis:100%;height:0"></div>
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbs.png"      alt="SBS"      style="width:12.5%" />
   <img src="https://github.com/Vianvolaeus/vv-subnodes/blob/resources/readme-resources/tags/sbsar.png"    alt="SBSAR"    style="width:12.5%" />
