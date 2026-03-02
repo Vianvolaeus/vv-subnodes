@@ -1,3 +1,4 @@
 .vscode
 sbs/.autosave/
 vv-subnodes-sbs/.autosave/
+releases/*
