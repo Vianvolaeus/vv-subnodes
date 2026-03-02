@@ -60,6 +60,11 @@
 
 ---
 
+## "I don't have Designer or Painter..."
+
+- You can still use everything here (for free!) using [*Substance Player*](https://helpx.adobe.com/substance-3d-player/home.html) - a standalone environment for using Substance filters / materials / etc.
+    - Also working on another solution :) 
+
 # Nodes
 
 <details>
