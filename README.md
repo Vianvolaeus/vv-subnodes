@@ -518,7 +518,7 @@
 
 | Parameter | Description |
 | --- | --- |
-| Standard | Rendering standard. Controls flip of UV coordinates for rendering order. If you're using a UV mapper and things are upsidedown; switch this. |
+| Standard | Rendering standard. Controls flip of UV coordinates for rendering order. If you're using a UV mapper node, or similar and things are upsidedown; switch this. <br> [Explanation:](https://alek-tron.com/TextureOrigins/TextureOrigins.html) |
 
 </details>
 
